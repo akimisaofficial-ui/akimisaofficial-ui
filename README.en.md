@@ -15,7 +15,7 @@
 ### For business
 - **Store loyalty program** (released). A guest card on the phone, a staff app and an owner dashboard. Kotlin, Vue, NestJS.
 - **Café loyalty program** (released). Its own version with a different design and earning rules. Kotlin, Vue, NestJS.
-- **Online store expastroy.ru** (discontinued). A store website, now offline.
+- **Online store** (discontinued). A store website, now offline.
 
 ### Android modules
 - **Aoi Discord Mic** (released). Discord sound stays in your headphones while you talk into the phone’s microphone. Java, LSPosed.
@@ -24,7 +24,7 @@
 
 ### Mods and automation
 - **Family Photo for The Sims 4** (released). Gathers Sims from all over town and poses them for a group shot. Python.
-- **Sims Statue Maker** (beta). Turns a Sim into a marble, gold or bronze statue. C#.
+- **Sims Statue Maker** (beta). Makes in-game statues of one Sim or a group. Materials from marble to obsidian, a pose editor, outfits, a pedestal and an engraved plate. C#.
 - **The Sims 4 family tree** (released). A website with portraits and links for the whole family. Python.
 - **Roblox fishing** (released). A script that fishes while you are away. Go.
 
