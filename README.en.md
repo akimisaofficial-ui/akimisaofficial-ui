@@ -1,6 +1,6 @@
 <a href="https://akimisaofficial-ui.github.io/?lang=en"><picture><source media="(max-width: 600px)" srcset="assets/hero-en-phone.svg"><img src="assets/hero-en.svg" width="100%" alt="Akimisa. I build apps, websites, servers, games and Android modules"></picture></a>
 
-<a href="https://akimisaofficial-ui.github.io/?lang=en#aoi-music"><picture><source media="(max-width: 600px)" srcset="assets/aoi-music-en-phone.svg"><img src="assets/aoi-music-en.svg" width="100%" alt="Aoi Music. Released. A music service for Android and Windows. Playlists, lyrics and listening together. The backend, website and admin panel are mine too. Kotlin, NestJS, Vue"></picture></a>
+<a href="https://akimisaofficial-ui.github.io/?lang=en#aoi-music"><picture><source media="(max-width: 600px)" srcset="assets/aoi-music-en-phone.svg"><img src="assets/aoi-music-en.svg" width="100%" alt="Aoi Music. Released. A music service for Android and Windows. Playlists, lyrics and listening together. The backend, website and admin panel are mine too. Kotlin, Node.js, NestJS, Vue"></picture></a>
 
 <a href="https://akimisaofficial-ui.github.io/?lang=en#aoivpn"><picture><source media="(max-width: 600px)" srcset="assets/aoivpn-en-phone.svg"><img src="assets/aoivpn-en.svg" width="100%" alt="AoiVPN. Released. A VPN for Android and Windows. Connection, server choice and subscription in one app. Based on FlClashX. Flutter, Go"></picture></a>
 
@@ -13,8 +13,8 @@
 ## And more
 
 ### For business
-- **Store loyalty program** (released). A guest card on the phone, a staff app and an owner dashboard. Kotlin, Vue, NestJS.
-- **Café loyalty program** (released). Its own version with a different design and earning rules. Kotlin, Vue, NestJS.
+- **Store loyalty program** (released). A guest card on the phone, a staff app and an owner dashboard. Kotlin, NestJS, PostgreSQL.
+- **Café loyalty program** (released). Its own version with a different design and earning rules. Kotlin, NestJS, PostgreSQL.
 - **Online store** (discontinued). A store website, now offline.
 
 ### Android modules
@@ -35,6 +35,8 @@
 - **AoiCLI** (discontinued). An Android terminal for AI agents. Kotlin.
 - **Telegram subscription bot** (discontinued). Issued subscriptions until a control panel replaced it. Python.
 
-I write Kotlin, TypeScript, Dart, Go, Python and GDScript. Most of the source code is private.
+<picture><source media="(max-width: 600px)" srcset="assets/stack-en-phone.svg"><img src="assets/stack-en.svg" width="100%" alt="Stack. Apps: Kotlin, Compose, Dart, Flutter, Java, Capacitor. Backend: Node.js, TypeScript, NestJS, Go, Python, Rust, PostgreSQL, Redis, WebSocket. Web: JavaScript, Vue, Vite, HTML, CSS, three.js. Games and mods: Godot, Unreal Engine, C++, C#. Infrastructure: Linux, Docker, nginx, nftables, GitHub Actions, Bash, PowerShell"></picture>
+
+Most of the source code is private.
 
 [Site](https://akimisaofficial-ui.github.io/?lang=en), [по-русски](README.md)
