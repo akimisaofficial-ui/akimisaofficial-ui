@@ -1,30 +1,40 @@
-<a href="https://akimisaofficial-ui.github.io/?lang=en"><picture><source media="(max-width: 600px)" srcset="assets/hero-en-phone.svg"><img src="assets/hero-en.svg" width="100%" alt="Akimisa. I build apps, servers and games"></picture></a>
+<a href="https://akimisaofficial-ui.github.io/?lang=en"><picture><source media="(max-width: 600px)" srcset="assets/hero-en-phone.svg"><img src="assets/hero-en.svg" width="100%" alt="Akimisa. I build apps, websites, servers, games and Android modules"></picture></a>
 
-The moon phase shows how far along a project is: 🌕&nbsp;released, 🌔&nbsp;beta, 🌒&nbsp;in&nbsp;development, 🌑&nbsp;discontinued.
+<a href="https://akimisaofficial-ui.github.io/?lang=en#aoi-music"><picture><source media="(max-width: 600px)" srcset="assets/aoi-music-en-phone.svg"><img src="assets/aoi-music-en.svg" width="100%" alt="Aoi Music. Released. A music service for Android and Windows. Playlists, lyrics and listening together. The backend, website and admin panel are mine too. Kotlin, NestJS, Vue"></picture></a>
 
-<a href="https://akimisaofficial-ui.github.io/?lang=en#aoi-music"><picture><source media="(max-width: 600px)" srcset="assets/aoi-music-en-phone.svg"><img src="assets/aoi-music-en.svg" width="100%" alt="Aoi Music. Released. A music service: apps, backend and admin panel. Kotlin, NestJS"></picture></a>
+<a href="https://akimisaofficial-ui.github.io/?lang=en#aoivpn"><picture><source media="(max-width: 600px)" srcset="assets/aoivpn-en-phone.svg"><img src="assets/aoivpn-en.svg" width="100%" alt="AoiVPN. Released. A VPN for Android and Windows. Connection, server choice and subscription in one app. Based on FlClashX. Flutter, Go"></picture></a>
 
-<a href="https://akimisaofficial-ui.github.io/?lang=en#aoivpn"><picture><source media="(max-width: 600px)" srcset="assets/aoivpn-en-phone.svg"><img src="assets/aoivpn-en.svg" width="100%" alt="AoiVPN. Released. A network client for Android and Windows, a FlClashX fork. Flutter, Go"></picture></a>
+<a href="https://akimisaofficial-ui.github.io/?lang=en#lads-ru"><picture><source media="(max-width: 600px)" srcset="assets/lads-ru-en-phone.svg"><img src="assets/lads-ru-en.svg" width="100%" alt="LADS in Russian. Released. A fan translation of Love and Deepspace: story, menus and text in pictures. The app installs it for you. Kotlin, Python"></picture></a>
 
-<a href="https://akimisaofficial-ui.github.io/?lang=en#lads-ru"><picture><source media="(max-width: 600px)" srcset="assets/lads-ru-en-phone.svg"><img src="assets/lads-ru-en.svg" width="100%" alt="LADS in Russian. Released. A fan translation of Love and Deepspace. Kotlin, Python"></picture></a>
+<a href="https://akimisaofficial-ui.github.io/?lang=en#catwar"><picture><source media="(max-width: 600px)" srcset="assets/catwar-en-phone.svg"><img src="assets/catwar-en.svg" width="100%" alt="Cat Wars. In development. A strategy game about cats: build a capital and capture buildings. Campaign, bots and online battles. Godot"></picture></a>
 
-<a href="https://akimisaofficial-ui.github.io/?lang=en#catwar"><picture><source media="(max-width: 600px)" srcset="assets/catwar-en-phone.svg"><img src="assets/catwar-en.svg" width="100%" alt="Cat Wars. In development. A strategy game with a capital and squads. Godot"></picture></a>
-
-<a href="https://akimisaofficial-ui.github.io/?lang=en#kvartaly"><picture><source media="(max-width: 600px)" srcset="assets/kvartaly-en-phone.svg"><img src="assets/kvartaly-en.svg" width="100%" alt="Kvartaly. Beta. A city trading board game for 2 to 6 players. JavaScript, three.js"></picture></a>
+<a href="https://akimisaofficial-ui.github.io/?lang=en#kvartaly"><picture><source media="(max-width: 600px)" srcset="assets/kvartaly-en-phone.svg"><img src="assets/kvartaly-en.svg" width="100%" alt="Kvartaly. Beta. A board game for 2 to 6 players: buy cities, build and trade. JavaScript, three.js"></picture></a>
 
 ## And more
 
-🌕 **Store loyalty program**. Guest card, owner dashboard and staff app. Kotlin, Vue, NestJS  
-🌕 **Café loyalty program**. A separate version with its own design and rules. Kotlin, Vue, NestJS  
-🌕 **The Sims 4 mods**. Family photos, Sim statues and a family tree site. Python, C#  
-🌕 **Android modules**. Discord microphone, OnePlus side key and charging. Java, Shell  
-🌕 **AI chat moved to Telegram**. Moved the DeepSeek history over, connected an API and the old chat’s memory. Python, JavaScript  
-🌕 **Roblox fishing**. A script that fishes on its own. Go  
-🌒 **Morsavel**. A fantasy role-playing game. Unreal Engine, Rust  
-🌒 **Network protocol**. An experiment of my own. Go  
-🌑 **Telegram subscription bot**. Replaced by a control panel. Python  
-🌑 **AoiCLI**. An Android terminal for AI agents. Kotlin  
+### For business
+- **Store loyalty program** (released). A guest card on the phone, a staff app and an owner dashboard. Kotlin, Vue, NestJS.
+- **Café loyalty program** (released). Its own version with a different design and earning rules. Kotlin, Vue, NestJS.
+- **Online store expastroy.ru** (discontinued). A store website, now offline.
+
+### Android modules
+- **Aoi Discord Mic** (released). Discord sound stays in your headphones while you talk into the phone’s microphone. Java, LSPosed.
+- **Aoi Side Key** (released). The OnePlus side key turns on the flashlight and switches noise cancelling. Java, Magisk.
+- **Aoi Charge NoLimit** (released). OnePlus keeps charging fast while the battery is below 45 °C. Shell, Magisk.
+
+### Mods and automation
+- **Family Photo for The Sims 4** (released). Gathers Sims from all over town and poses them for a group shot. Python.
+- **Sims Statue Maker** (beta). Turns a Sim into a marble, gold or bronze statue. C#.
+- **The Sims 4 family tree** (released). A website with portraits and links for the whole family. Python.
+- **Roblox fishing** (released). A script that fishes while you are away. Go.
+
+### Games and experiments
+- **Morsavel** (in development). A fantasy role-playing game with its own world and campaign. Unreal Engine, Rust.
+- **AI chat moved to Telegram** (released). A DeepSeek character moved with its history and remembers the old chat. Python, JavaScript.
+- **Network protocol** (in development). Keeps the session alive when a connection drops. Go.
+- **AoiCLI** (discontinued). An Android terminal for AI agents. Kotlin.
+- **Telegram subscription bot** (discontinued). Issued subscriptions until a control panel replaced it. Python.
 
 I write Kotlin, TypeScript, Dart, Go, Python and GDScript. Most of the source code is private.
 
-[Site](https://akimisaofficial-ui.github.io/?lang=en) · [По-русски](README.md)
+[Site](https://akimisaofficial-ui.github.io/?lang=en), [по-русски](README.md)
