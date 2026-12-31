@@ -1,32 +1,30 @@
-**Русский** · [English](README.en.md)
+<a href="https://akimisaofficial-ui.github.io/"><picture><source media="(max-width: 600px)" srcset="assets/hero-ru-phone.svg"><img src="assets/hero-ru.svg" width="100%" alt="Akimisa. Делаю приложения, серверы и игры"></picture></a>
 
-<div align="center">
+Фаза луны показывает, на какой стадии проект: 🌕&nbsp;выпущено, 🌔&nbsp;бета, 🌒&nbsp;в&nbsp;разработке, 🌑&nbsp;заброшено.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Akimisa · Aoi Studio" width="100%"></picture>
+<a href="https://akimisaofficial-ui.github.io/#aoi-music"><picture><source media="(max-width: 600px)" srcset="assets/aoi-music-ru-phone.svg"><img src="assets/aoi-music-ru.svg" width="100%" alt="Aoi Music. Выпущено. Музыкальный сервис: приложения, сервер и админка. Kotlin, NestJS"></picture></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-ru-dark.svg"><img src="assets/about-ru-light.svg" width="412" alt="Чем занимаюсь: Приложения для Android и Windows; Серверы, базы данных и админки; Игры, моды и переводы"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-ru-dark.svg"><img src="assets/stack-ru-light.svg" width="412" alt="Стек: Kotlin, Compose, Flutter, NestJS, PostgreSQL, Python, Go, Godot, Unreal, Vue, Linux, Docker, nginx"></picture>
+<a href="https://akimisaofficial-ui.github.io/#aoivpn"><picture><source media="(max-width: 600px)" srcset="assets/aoivpn-ru-phone.svg"><img src="assets/aoivpn-ru.svg" width="100%" alt="AoiVPN. Выпущено. Сетевой клиент для Android и Windows, форк FlClashX. Flutter, Go"></picture></a>
 
-<a href="https://akimisaofficial-ui.github.io/#aoi-music"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/aoi-music-ru-dark.svg"><img src="assets/aoi-music-ru-light.svg" width="412" alt="Aoi Music. Выпущено. Музыкальный сервис: приложения, сервер и админка"></picture></a>&nbsp;<a href="https://akimisaofficial-ui.github.io/#aoivpn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/aoivpn-ru-dark.svg"><img src="assets/aoivpn-ru-light.svg" width="412" alt="AoiVPN. Выпущено. Сетевой клиент для Android и Windows, форк FlClashX"></picture></a>
+<a href="https://akimisaofficial-ui.github.io/#lads-ru"><picture><source media="(max-width: 600px)" srcset="assets/lads-ru-ru-phone.svg"><img src="assets/lads-ru-ru.svg" width="100%" alt="Русификатор LADS. Выпущено. Фанатский перевод Love and Deepspace. Kotlin, Python"></picture></a>
 
-<a href="https://akimisaofficial-ui.github.io/#lads-ru"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lads-ru-ru-dark.svg"><img src="assets/lads-ru-ru-light.svg" width="412" alt="Русификатор LADS. Выпущено. Фанатский перевод Love and Deepspace"></picture></a>&nbsp;<a href="https://akimisaofficial-ui.github.io/#kvartaly"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kvartaly-ru-dark.svg"><img src="assets/kvartaly-ru-light.svg" width="412" alt="Кварталы. Бета. Настольная игра о городах для 2–6 человек"></picture></a>
+<a href="https://akimisaofficial-ui.github.io/#catwar"><picture><source media="(max-width: 600px)" srcset="assets/catwar-ru-phone.svg"><img src="assets/catwar-ru.svg" width="100%" alt="Кошачьи войны. В разработке. Стратегия со столицей и отрядами. Godot"></picture></a>
 
-<a href="https://akimisaofficial-ui.github.io/#catwar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/catwar-ru-dark.svg"><img src="assets/catwar-ru-light.svg" width="412" alt="Кошачьи войны. В разработке. Стратегия со столицей и отрядами"></picture></a>
+<a href="https://akimisaofficial-ui.github.io/#kvartaly"><picture><source media="(max-width: 600px)" srcset="assets/kvartaly-ru-phone.svg"><img src="assets/kvartaly-ru.svg" width="100%" alt="Кварталы. Бета. Настольная игра о городах для 2–6 человек. JavaScript, three.js"></picture></a>
 
-</div>
+## И ещё
 
-### Ещё проекты
+🌕 **Программа лояльности для магазина**. Карта гостя, кабинет владельца и приложение для сотрудников. Kotlin, Vue, NestJS  
+🌕 **Программа лояльности для кафе**. Отдельная версия со своим дизайном и правилами. Kotlin, Vue, NestJS  
+🌕 **Моды для The Sims 4**. Семейное фото, статуи из симов и сайт семейного древа. Python, C#  
+🌕 **Модули для Android**. Микрофон для Discord, боковая кнопка и зарядка OnePlus. Java, Shell  
+🌕 **Перенос чата с ИИ в Telegram**. Перенёс историю из DeepSeek, подключил API и память старого чата. Python, JavaScript  
+🌕 **Рыбалка для Roblox**. Скрипт, который ловит рыбу сам. Go  
+🌒 **Morsavel**. Фэнтезийная ролевая игра. Unreal Engine, Rust  
+🌒 **Сетевой протокол**. Собственный эксперимент. Go  
+🌑 **Telegram-бот для подписок**. Его заменила панель управления. Python  
+🌑 **AoiCLI**. Терминал для ИИ-агентов на Android. Kotlin  
 
-| Проект | Что это | Статус |
-|---|---|---|
-| **Программа лояльности для магазина** | Карта гостя, кабинет владельца и приложение для сотрудников. Kotlin, Vue, NestJS | 🟢&nbsp;Выпущено |
-| **Программа лояльности для кафе** | Отдельная версия со своим дизайном и правилами. Kotlin, Vue, NestJS | 🟢&nbsp;Выпущено |
-| **Моды для The Sims 4** | Семейное фото, статуи из симов и сайт семейного древа. Python, C# | 🟢&nbsp;Выпущено |
-| **Модули для Android** | Микрофон для Discord, боковая кнопка и зарядка OnePlus. Java, Shell | 🟢&nbsp;Выпущено |
-| **Перенос чата с ИИ в Telegram** | Перенёс историю из DeepSeek, подключил API и память старого чата. Python, JavaScript | 🟢&nbsp;Выпущено |
-| **Рыбалка для Roblox** | Скрипт, который ловит рыбу сам. Go | 🟢&nbsp;Выпущено |
-| **Morsavel** | Фэнтезийная ролевая игра. Unreal Engine, Rust | 🔵&nbsp;В&nbsp;разработке |
-| **Сетевой протокол** | Собственный эксперимент. Go | 🔵&nbsp;В&nbsp;разработке |
-| **Telegram-бот для подписок** | Его заменила панель управления. Python | ⚪&nbsp;Заброшено |
-| **AoiCLI** | Терминал для ИИ-агентов на Android. Kotlin | ⚪&nbsp;Заброшено |
+Пишу на Kotlin, TypeScript, Dart, Go, Python и GDScript. Код большинства проектов закрыт.
 
-[Сайт с проектами](https://akimisaofficial-ui.github.io/). Код большинства проектов закрыт.
+[Сайт](https://akimisaofficial-ui.github.io/) · [In English](README.en.md)

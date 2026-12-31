@@ -1,32 +1,30 @@
-[Русский](README.md) · **English**
+<a href="https://akimisaofficial-ui.github.io/?lang=en"><picture><source media="(max-width: 600px)" srcset="assets/hero-en-phone.svg"><img src="assets/hero-en.svg" width="100%" alt="Akimisa. I build apps, servers and games"></picture></a>
 
-<div align="center">
+The moon phase shows how far along a project is: 🌕&nbsp;released, 🌔&nbsp;beta, 🌒&nbsp;in&nbsp;development, 🌑&nbsp;discontinued.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Akimisa · Aoi Studio" width="100%"></picture>
+<a href="https://akimisaofficial-ui.github.io/?lang=en#aoi-music"><picture><source media="(max-width: 600px)" srcset="assets/aoi-music-en-phone.svg"><img src="assets/aoi-music-en.svg" width="100%" alt="Aoi Music. Released. A music service: apps, backend and admin panel. Kotlin, NestJS"></picture></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-en-dark.svg"><img src="assets/about-en-light.svg" width="412" alt="What I do: Android and Windows apps; Backends, databases and admin panels; Games, mods and translations"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-en-dark.svg"><img src="assets/stack-en-light.svg" width="412" alt="Stack: Kotlin, Compose, Flutter, NestJS, PostgreSQL, Python, Go, Godot, Unreal, Vue, Linux, Docker, nginx"></picture>
+<a href="https://akimisaofficial-ui.github.io/?lang=en#aoivpn"><picture><source media="(max-width: 600px)" srcset="assets/aoivpn-en-phone.svg"><img src="assets/aoivpn-en.svg" width="100%" alt="AoiVPN. Released. A network client for Android and Windows, a FlClashX fork. Flutter, Go"></picture></a>
 
-<a href="https://akimisaofficial-ui.github.io/?lang=en#aoi-music"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/aoi-music-en-dark.svg"><img src="assets/aoi-music-en-light.svg" width="412" alt="Aoi Music. Released. A music service: apps, backend and admin panel"></picture></a>&nbsp;<a href="https://akimisaofficial-ui.github.io/?lang=en#aoivpn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/aoivpn-en-dark.svg"><img src="assets/aoivpn-en-light.svg" width="412" alt="AoiVPN. Released. A network client for Android and Windows, a FlClashX fork"></picture></a>
+<a href="https://akimisaofficial-ui.github.io/?lang=en#lads-ru"><picture><source media="(max-width: 600px)" srcset="assets/lads-ru-en-phone.svg"><img src="assets/lads-ru-en.svg" width="100%" alt="LADS in Russian. Released. A fan translation of Love and Deepspace. Kotlin, Python"></picture></a>
 
-<a href="https://akimisaofficial-ui.github.io/?lang=en#lads-ru"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lads-ru-en-dark.svg"><img src="assets/lads-ru-en-light.svg" width="412" alt="LADS in Russian. Released. A fan translation of Love and Deepspace"></picture></a>&nbsp;<a href="https://akimisaofficial-ui.github.io/?lang=en#kvartaly"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kvartaly-en-dark.svg"><img src="assets/kvartaly-en-light.svg" width="412" alt="Kvartaly. Beta. A city trading board game for 2 to 6 players"></picture></a>
+<a href="https://akimisaofficial-ui.github.io/?lang=en#catwar"><picture><source media="(max-width: 600px)" srcset="assets/catwar-en-phone.svg"><img src="assets/catwar-en.svg" width="100%" alt="Cat Wars. In development. A strategy game with a capital and squads. Godot"></picture></a>
 
-<a href="https://akimisaofficial-ui.github.io/?lang=en#catwar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/catwar-en-dark.svg"><img src="assets/catwar-en-light.svg" width="412" alt="Cat Wars. In development. A strategy game with a capital and squads"></picture></a>
+<a href="https://akimisaofficial-ui.github.io/?lang=en#kvartaly"><picture><source media="(max-width: 600px)" srcset="assets/kvartaly-en-phone.svg"><img src="assets/kvartaly-en.svg" width="100%" alt="Kvartaly. Beta. A city trading board game for 2 to 6 players. JavaScript, three.js"></picture></a>
 
-</div>
+## And more
 
-### More projects
+🌕 **Store loyalty program**. Guest card, owner dashboard and staff app. Kotlin, Vue, NestJS  
+🌕 **Café loyalty program**. A separate version with its own design and rules. Kotlin, Vue, NestJS  
+🌕 **The Sims 4 mods**. Family photos, Sim statues and a family tree site. Python, C#  
+🌕 **Android modules**. Discord microphone, OnePlus side key and charging. Java, Shell  
+🌕 **AI chat moved to Telegram**. Moved the DeepSeek history over, connected an API and the old chat’s memory. Python, JavaScript  
+🌕 **Roblox fishing**. A script that fishes on its own. Go  
+🌒 **Morsavel**. A fantasy role-playing game. Unreal Engine, Rust  
+🌒 **Network protocol**. An experiment of my own. Go  
+🌑 **Telegram subscription bot**. Replaced by a control panel. Python  
+🌑 **AoiCLI**. An Android terminal for AI agents. Kotlin  
 
-| Project | About | Status |
-|---|---|---|
-| **Store loyalty program** | Guest card, owner dashboard and staff app. Kotlin, Vue, NestJS | 🟢&nbsp;Released |
-| **Café loyalty program** | A separate version with its own design and rules. Kotlin, Vue, NestJS | 🟢&nbsp;Released |
-| **The Sims 4 mods** | Family photos, Sim statues and a family tree site. Python, C# | 🟢&nbsp;Released |
-| **Android modules** | Discord microphone, OnePlus side key and charging. Java, Shell | 🟢&nbsp;Released |
-| **AI chat moved to Telegram** | Moved the DeepSeek history over, connected an API and the old chat’s memory. Python, JavaScript | 🟢&nbsp;Released |
-| **Roblox fishing** | A script that fishes on its own. Go | 🟢&nbsp;Released |
-| **Morsavel** | A fantasy role-playing game. Unreal Engine, Rust | 🔵&nbsp;In&nbsp;development |
-| **Network protocol** | An experiment of my own. Go | 🔵&nbsp;In&nbsp;development |
-| **Telegram subscription bot** | Replaced by a control panel. Python | ⚪&nbsp;Discontinued |
-| **AoiCLI** | An Android terminal for AI agents. Kotlin | ⚪&nbsp;Discontinued |
+I write Kotlin, TypeScript, Dart, Go, Python and GDScript. Most of the source code is private.
 
-[Project site](https://akimisaofficial-ui.github.io/?lang=en). Most of the source code is private.
+[Site](https://akimisaofficial-ui.github.io/?lang=en) · [По-русски](README.md)
