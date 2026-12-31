@@ -1,147 +1,32 @@
 **Русский** · [English](README.en.md)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Akimisa · Aoi Studio" width="100%">
-</picture>
+<div align="center">
 
-Я Akimisa, разработчик Aoi Studio. Делаю приложения для Android и Windows,
-серверные сервисы и игры.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Akimisa · Aoi Studio" width="100%"></picture>
 
-[Сайт с проектами](https://akimisaofficial-ui.github.io/)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-ru-dark.svg"><img src="assets/about-ru-light.svg" width="412" alt="Чем занимаюсь: Приложения для Android и Windows; Серверы, базы данных и админки; Игры, моды и переводы"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-ru-dark.svg"><img src="assets/stack-ru-light.svg" width="412" alt="Стек: Kotlin, Compose, Flutter, NestJS, PostgreSQL, Python, Go, Godot, Unreal, Vue, Linux, Docker, nginx"></picture>
 
-## Aoi Music
+<a href="https://akimisaofficial-ui.github.io/#aoi-music"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/aoi-music-ru-dark.svg"><img src="assets/aoi-music-ru-light.svg" width="412" alt="Aoi Music. Выпущено. Музыкальный сервис: приложения, сервер и админка"></picture></a>&nbsp;<a href="https://akimisaofficial-ui.github.io/#aoivpn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/aoivpn-ru-dark.svg"><img src="assets/aoivpn-ru-light.svg" width="412" alt="AoiVPN. Выпущено. Сетевой клиент для Android и Windows, форк FlClashX"></picture></a>
 
-Музыкальный сервис в работе с марта 2026 года. В плеере слова
-подсвечиваются по мере исполнения. Можно сменить тему, настроить
-эквалайзер, слушать музыку вместе и поставить таймер сна.
+<a href="https://akimisaofficial-ui.github.io/#lads-ru"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lads-ru-ru-dark.svg"><img src="assets/lads-ru-ru-light.svg" width="412" alt="Русификатор LADS. Выпущено. Фанатский перевод Love and Deepspace"></picture></a>&nbsp;<a href="https://akimisaofficial-ui.github.io/#kvartaly"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kvartaly-ru-dark.svg"><img src="assets/kvartaly-ru-light.svg" width="412" alt="Кварталы. Бета. Настольная игра о городах для 2–6 человек"></picture></a>
 
-<p>
-  <img src="assets/aoi-music-lyrics-theme-gold.jpg" alt="Плеер с золотой подсветкой строки" width="46%">
-  <img src="assets/aoi-music-lyrics-word-by-word.jpg" alt="Заливка текущего слова" width="46%">
-</p>
+<a href="https://akimisaofficial-ui.github.io/#raccoon-run"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/raccoon-run-ru-dark.svg"><img src="assets/raccoon-run-ru-light.svg" width="412" alt="Raccoon Run. В разработке. Трёхмерная стелс-игра про енота"></picture></a>&nbsp;<a href="https://akimisaofficial-ui.github.io/#catwar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/catwar-ru-dark.svg"><img src="assets/catwar-ru-light.svg" width="412" alt="Кошачьи войны. В разработке. Стратегия со столицей и отрядами"></picture></a>
 
-Android на Kotlin, Jetpack Compose и Media3. Windows на Compose Desktop.
-Общий код на Kotlin Multiplatform. Сервер на NestJS и PostgreSQL,
-отдельный сервис на Python и FastAPI. Админка на Vue 3 и Capacitor.
+</div>
 
-[Подробнее об Aoi Music](projects/aoi-music/README.md)
+### Ещё проекты
 
-## AoiVPN
+| Проект | Что это | Статус |
+|---|---|---|
+| **Программа лояльности для магазина** | Карта гостя, кабинет владельца и приложение для сотрудников. Kotlin, Vue, NestJS | 🟢&nbsp;Выпущено |
+| **Программа лояльности для кафе** | Отдельная версия со своим дизайном и правилами. Kotlin, Vue, NestJS | 🟢&nbsp;Выпущено |
+| **Моды для The Sims 4** | Семейное фото, статуи из симов и сайт семейного древа. Python, C# | 🟢&nbsp;Выпущено |
+| **Модули для Android** | Микрофон для Discord, боковая кнопка и зарядка OnePlus. Java, Shell | 🟢&nbsp;Выпущено |
+| **AoiCLI** | Терминал для ИИ-агентов на Android. Kotlin | 🟡&nbsp;Бета |
+| **Чат с ИИ-персонажем** | Личное приложение со своим сервером. Java, JavaScript | 🟡&nbsp;Бета |
+| **Morsavel** | Фэнтезийная ролевая игра. Unreal Engine, Rust | 🔵&nbsp;В&nbsp;разработке |
+| **Сетевой протокол** | Собственный эксперимент. Go | 🔵&nbsp;В&nbsp;разработке |
+| **Telegram-бот для подписок** | Его заменила панель управления. Python | ⚪&nbsp;Заброшено |
+| **Автоматизация для Roblox** | Небольшая программа. Go | ⚪&nbsp;Заброшено |
 
-AoiVPN — сетевой клиент на Flutter и Dart, форк FlClashX. Я переработал
-интерфейс и интегрировал клиент с панелью управления.
-
-Панель — форк mikan, сетевое ядро — форк Citrus/mihomo. Оба написаны на
-Go.
-
-<img src="assets/aoivpn-mark.jpg" alt="Колибри на фоне щита в кадре из промо-ролика AoiVPN" width="52%">
-
-*Кадр из промо-ролика AoiVPN.*
-
-[Подробнее об AoiVPN](projects/aoivpn/README.md)
-
-## Raccoon Run
-
-Трёхмерная стелс-игра для телефона, планшета и ПК. Чтобы остаться
-незамеченным, еноту нужно держаться вне поля зрения охранников и камер
-наблюдения. На заметность также влияют звук шагов и темнота. Godot 4.8,
-GDScript.
-
-<img src="assets/raccoon-run-hero.jpg" alt="Герой Raccoon Run — енот с рюкзаком" width="62%">
-
-[Подробнее о Raccoon Run](projects/raccoon-run/README.md)
-
-## Другие проекты
-
-### Приложения и сервисы
-
-- **AoiCLI** — терминал для ИИ-агентов на Android со вкладками и
-  библиотекой сессий. Когда приложение свёрнуто, Android не закрывает
-  службу терминала. Kotlin.
-- **Чат с ИИ-персонажем** — личный проект для Android на базе собственного
-  сервера SillyTavern. Переписка сразу открывается из копии на телефоне, а
-  если свернуть приложение, ответ допишется в фоне и придёт в уведомлении.
-  Java, JavaScript.
-
-### Работы на заказ
-
-- **Программа лояльности для магазина** — гости получают карту с QR-кодом,
-  копят баллы и повышают уровень. У владельца есть кабинет на Vue 3, у
-  сотрудников — Android-приложение на Kotlin. NestJS, PostgreSQL, первый
-  прототип на Flutter.
-- **Программа лояльности для кафе** — отдельный продукт на основе
-  программы для магазина. У кафе свои правила, дизайн и сервер.
-
-### Игры
-
-- **[Кошачьи войны](projects/catwar/README.md)** — стратегия со столицей, отрядами, командирами и
-  кампанией. Версия 0.29, клиент на Godot для Android и Windows,
-  собственный сервер.
-- **Morsavel** — прототип фэнтезийной ролевой игры версии 0.4 на Unreal
-  Engine 5.9. В проект входят подробное описание мира, рас, классов и
-  боевой системы, библиотека расчётов на Rust и доработки стороннего
-  редактора персонажей.
-
-### Переводы и моды
-
-- **[Русификатор Love and Deepspace](projects/lads-ru/README.md)** — неофициальный фанатский перевод
-  мобильной игры, включая тексты, надписи на картинках и шрифты.
-  Приложение для Android ставит перевод без root, возобновляет загрузку,
-  возвращает оригинал и принимает правки игроков. Kotlin, Compose, скрипты
-  на Python.
-
-  Не связан с Papergames, права на игру принадлежат её авторам.
-
-- **Семейное фото для The Sims 4** — собирает выбранных симов в точке
-  клика, выстраивает их рядами и задаёт позы. Python.
-- **Sims Statue Maker** — программа для Windows, которая превращает сима в
-  статую из мрамора, золота, бронзы или камня. C#.
-- **Семейное древо The Sims 4** — превращает выгрузку семейного древа в
-  сайт с портретами. Python, HTML.
-
-### Модули и утилиты
-
-- **Aoi Discord Mic** — модуль LSPosed выводит звук в Bluetooth-наушники,
-  а для разговора использует микрофон телефона. Java.
-- **Aoi Side Key** — модуль Magisk/KernelSU для OnePlus. Боковая кнопка
-  включает фонарик и переключает режимы шумоподавления. Java.
-- **Aoi Charge NoLimit** — модуль Magisk/KernelSU управляет программным
-  ограничением зарядки в зависимости от температуры и возвращает его при
-  45 °C. Shell.
-- **Termux Zone** — служба Android меняет часовой пояс телефона на время
-  работы Termux. Shell.
-- **Автоматизация для Roblox** — небольшая программа на Go.
-
-### Сети и серверы
-
-- **Панель управления** — форк mikan на Go. Я доработал панель и
-  интегрировал с ней клиент AoiVPN.
-- **Сетевое ядро** — форк Citrus/mihomo на Go с моими доработками.
-- **TLS-библиотека** — форк uTLS на Go с моими доработками.
-- **Собственный транспортный протокол** — эксперимент на Go. Сессия
-  сохраняется при разрыве отдельных соединений, используются только
-  стандартные шифры.
-- **Telegram-бот для подписок** — проект на Python, сейчас в архиве.
-- **Инфраструктура** — несколько VPS в разных странах под управлением
-  Linux. Использую Docker и nginx, слежу за работой серверов, делаю
-  резервные копии и запускаю выкладку скриптами.
-
-### Видео
-
-- **Промо-ролики** — вертикальное видео с частотой 60 кадров/с. Код на
-  JavaScript рисует каждый кадр на canvas, монтаж синхронизирован с
-  музыкой.
-
-## Стек
-
-- **Клиенты** — Kotlin, Compose, Media3, Flutter, Dart, Vue 3, Capacitor.
-- **Сервисы** — NestJS, PostgreSQL, Python, FastAPI, Go.
-- **Игры и моды** — Godot 4.8, GDScript, Unreal Engine 5.9, Rust, Python,
-  C#.
-- **Серверы** — Linux, Docker, nginx. Несколько VPS в разных странах,
-  резервные копии и мониторинг.
-
-## Контакты
-
-GitHub · [@akimisaofficial-ui](https://github.com/akimisaofficial-ui)
+[Сайт с проектами](https://akimisaofficial-ui.github.io/). Код большинства проектов закрыт.
