@@ -10,7 +10,7 @@
 
 <a href="https://akimisaofficial-ui.github.io/#lads-ru"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lads-ru-ru-dark.svg"><img src="assets/lads-ru-ru-light.svg" width="412" alt="Русификатор LADS. Выпущено. Фанатский перевод Love and Deepspace"></picture></a>&nbsp;<a href="https://akimisaofficial-ui.github.io/#kvartaly"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kvartaly-ru-dark.svg"><img src="assets/kvartaly-ru-light.svg" width="412" alt="Кварталы. Бета. Настольная игра о городах для 2–6 человек"></picture></a>
 
-<a href="https://akimisaofficial-ui.github.io/#raccoon-run"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/raccoon-run-ru-dark.svg"><img src="assets/raccoon-run-ru-light.svg" width="412" alt="Raccoon Run. В разработке. Трёхмерная стелс-игра про енота"></picture></a>&nbsp;<a href="https://akimisaofficial-ui.github.io/#catwar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/catwar-ru-dark.svg"><img src="assets/catwar-ru-light.svg" width="412" alt="Кошачьи войны. В разработке. Стратегия со столицей и отрядами"></picture></a>
+<a href="https://akimisaofficial-ui.github.io/#catwar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/catwar-ru-dark.svg"><img src="assets/catwar-ru-light.svg" width="412" alt="Кошачьи войны. В разработке. Стратегия со столицей и отрядами"></picture></a>
 
 </div>
 
@@ -22,11 +22,11 @@
 | **Программа лояльности для кафе** | Отдельная версия со своим дизайном и правилами. Kotlin, Vue, NestJS | 🟢&nbsp;Выпущено |
 | **Моды для The Sims 4** | Семейное фото, статуи из симов и сайт семейного древа. Python, C# | 🟢&nbsp;Выпущено |
 | **Модули для Android** | Микрофон для Discord, боковая кнопка и зарядка OnePlus. Java, Shell | 🟢&nbsp;Выпущено |
-| **AoiCLI** | Терминал для ИИ-агентов на Android. Kotlin | 🟡&nbsp;Бета |
-| **Чат с ИИ-персонажем** | Личное приложение со своим сервером. Java, JavaScript | 🟡&nbsp;Бета |
+| **Перенос чата с ИИ в Telegram** | Перенёс историю из DeepSeek, подключил API и память старого чата. Python, JavaScript | 🟢&nbsp;Выпущено |
+| **Рыбалка для Roblox** | Скрипт, который ловит рыбу сам. Go | 🟢&nbsp;Выпущено |
 | **Morsavel** | Фэнтезийная ролевая игра. Unreal Engine, Rust | 🔵&nbsp;В&nbsp;разработке |
 | **Сетевой протокол** | Собственный эксперимент. Go | 🔵&nbsp;В&nbsp;разработке |
 | **Telegram-бот для подписок** | Его заменила панель управления. Python | ⚪&nbsp;Заброшено |
-| **Автоматизация для Roblox** | Небольшая программа. Go | ⚪&nbsp;Заброшено |
+| **AoiCLI** | Терминал для ИИ-агентов на Android. Kotlin | ⚪&nbsp;Заброшено |
 
 [Сайт с проектами](https://akimisaofficial-ui.github.io/). Код большинства проектов закрыт.

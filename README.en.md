@@ -10,7 +10,7 @@
 
 <a href="https://akimisaofficial-ui.github.io/?lang=en#lads-ru"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lads-ru-en-dark.svg"><img src="assets/lads-ru-en-light.svg" width="412" alt="LADS in Russian. Released. A fan translation of Love and Deepspace"></picture></a>&nbsp;<a href="https://akimisaofficial-ui.github.io/?lang=en#kvartaly"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kvartaly-en-dark.svg"><img src="assets/kvartaly-en-light.svg" width="412" alt="Kvartaly. Beta. A city trading board game for 2 to 6 players"></picture></a>
 
-<a href="https://akimisaofficial-ui.github.io/?lang=en#raccoon-run"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/raccoon-run-en-dark.svg"><img src="assets/raccoon-run-en-light.svg" width="412" alt="Raccoon Run. In development. A 3D stealth game about a raccoon"></picture></a>&nbsp;<a href="https://akimisaofficial-ui.github.io/?lang=en#catwar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/catwar-en-dark.svg"><img src="assets/catwar-en-light.svg" width="412" alt="Cat Wars. In development. A strategy game with a capital and squads"></picture></a>
+<a href="https://akimisaofficial-ui.github.io/?lang=en#catwar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/catwar-en-dark.svg"><img src="assets/catwar-en-light.svg" width="412" alt="Cat Wars. In development. A strategy game with a capital and squads"></picture></a>
 
 </div>
 
@@ -22,11 +22,11 @@
 | **Café loyalty program** | A separate version with its own design and rules. Kotlin, Vue, NestJS | 🟢&nbsp;Released |
 | **The Sims 4 mods** | Family photos, Sim statues and a family tree site. Python, C# | 🟢&nbsp;Released |
 | **Android modules** | Discord microphone, OnePlus side key and charging. Java, Shell | 🟢&nbsp;Released |
-| **AoiCLI** | An Android terminal for AI agents. Kotlin | 🟡&nbsp;Beta |
-| **AI character chat** | A personal app with its own server. Java, JavaScript | 🟡&nbsp;Beta |
+| **AI chat moved to Telegram** | Moved the DeepSeek history over, connected an API and the old chat’s memory. Python, JavaScript | 🟢&nbsp;Released |
+| **Roblox fishing** | A script that fishes on its own. Go | 🟢&nbsp;Released |
 | **Morsavel** | A fantasy role-playing game. Unreal Engine, Rust | 🔵&nbsp;In&nbsp;development |
 | **Network protocol** | An experiment of my own. Go | 🔵&nbsp;In&nbsp;development |
 | **Telegram subscription bot** | Replaced by a control panel. Python | ⚪&nbsp;Discontinued |
-| **Roblox automation** | A small utility. Go | ⚪&nbsp;Discontinued |
+| **AoiCLI** | An Android terminal for AI agents. Kotlin | ⚪&nbsp;Discontinued |
 
 [Project site](https://akimisaofficial-ui.github.io/?lang=en). Most of the source code is private.
